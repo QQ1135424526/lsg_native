@@ -1,0 +1,7 @@
+id=lsg_native
+name=锁屏手势·原生版
+version=v1.0.1
+versionCode=10001
+author=萬里qin
+description=纯 KernelSU 原生实现「锁屏空白处双击息屏」，让第三方 MAML 主题也拥有与官方经典/无界锁屏一致的双击息屏能力：守护进程监听触摸事件并注入电源键，支持上下防误触边距、屏下指纹区排除、图案/密码界面保护，跟随系统「锁屏双击亮屏与息屏」开关；纯事件驱动、无轮询无唤醒锁，耗电基本可以忽略不计。不依赖 LSPosed/Xposed。模块页「执行」按钮可一键开关。
+updateJson=https://modules.kernelsu.org/api/v1/modules/lsg_native/update.json

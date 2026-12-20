@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KernelSU-Modules/tools/main/schemas/module.schema.json
+# KernelSU Modules metadata. Reference: https://developers.kernelsu.org/docs/module-yaml
+# version / versionCode come from module/module.prop inside the release ZIP, not from this file.
+schemaVersion: 1
+id: lsg_native
+name: 锁屏手势·原生版
+summary: "纯 KernelSU 原生实现的锁屏双击息屏：让第三方 MAML 主题也拥有与官方经典/无界锁屏一致的双击息屏能力，不依赖 LSPosed/Xposed；事件驱动无轮询无唤醒锁，耗电基本可以忽略不计。"
+description: README.md
+license: MIT
+homepage: https://github.com/QQ135424526/lsg_native
+support: https://github.com/QQ135424526/lsg_native/issues
+tags: [lockscreen, gesture, xiaomi, hyperos]
+icon: assets/icon.png
+metamodule: false
+
+authors:
+  - name: 萬里qin
+    url: https://github.com/QQ135424526
+
+compatibility:
+  androidMinApi: 31
+  architectures: [arm64-v8a]
+
+release:
+  assetPattern: "lsg_native-*.zip"

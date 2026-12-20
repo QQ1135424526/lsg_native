@@ -1,0 +1,26 @@
+# 锁屏手势·原生版 配置文件（修改后执行 lsg-ctl restart 生效）
+# 总开关：1 开启，0 关闭
+ENABLED=1
+# 顶部 / 底部防误触边距（dp）
+TOP_DP=12
+BOTTOM_DP=24
+# 双击间隔上限（毫秒，从第一次按下到第二次按下的时间；官方 DoubleTapHelper 为 400）
+DOUBLE_TAP_MS=400
+# 单次点击最长按住时间（毫秒，超过视为长按，不算点击）
+TAP_MAX_MS=260
+# 两次点击的位置偏差上限（dp）
+POS_TOL_DP=40
+# 单次点击内部允许的抖动（dp）
+MOVE_TOL_DP=12
+# 屏下指纹区域排除：1 开启，0 关闭
+UDFPS_EXCLUDE=1
+# 自定义指纹排除圆（屏幕像素 "cx,cy,r"），留空自动探测
+UDFPS_REGION=
+# 触摸屏设备节点，留空自动探测
+TOUCH_DEV=
+# 电源键设备节点，留空自动探测
+POWER_DEV=
+# 触摸唤醒后的忽略窗口（毫秒），防止「双击亮屏」被误判为双击息屏
+WAKE_IGNORE_MS=800
+# 调试日志：1 输出每次点击判定细节
+DEBUG=0
