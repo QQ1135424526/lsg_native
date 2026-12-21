@@ -1,5 +1,8 @@
 # 锁屏手势·原生版（lsg_native）
 
+[![Release](https://img.shields.io/github/v/release/QQ1135424526/lsg_native?style=flat-square&label=release)](https://github.com/QQ1135424526/lsg_native/releases/latest)
+
+
 纯 KernelSU 原生实现的「锁屏空白处双击息屏」，**不依赖 LSPosed / Xposed**，让第三方 MAML 主题（如「补全计划one」）也拥有与官方经典 / 无界锁屏一致的双击息屏体验。
 
 ## 背景：官方机制 vs 第三方主题
@@ -45,7 +48,7 @@ HyperOS 的「设置 → 锁屏 → 锁屏双击亮屏与息屏」（`Settings.S
 
 ## 安装
 
-1. 下载 Release 中的 `lsg_native-<versionCode>-<version>.zip`
+1. 前往 [GitHub Releases](https://github.com/QQ1135424526/lsg_native/releases/latest) 下载最新版 `lsg_native-<versionCode>-<version>.zip`（也可点页面顶部 Release 徽章直达）
 2. KernelSU 系管理器 → 模块 → 从本地安装 → 选择 zip
 3. 重启手机
 
